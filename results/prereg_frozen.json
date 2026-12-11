@@ -1,0 +1,25 @@
+{
+  "april_b2": {
+    "Blitz": [
+      -0.07701915079437434,
+      1.8216921695858999,
+      0.15216512233073584
+    ],
+    "Bullet": [
+      -0.06112165304271535,
+      1.9401196299903702,
+      0.1071010422401771
+    ],
+    "Classical": [
+      -0.08342848007493892,
+      1.7784040491356066,
+      0.1730636904616039
+    ]
+  },
+  "tau_fast_s": 1800.0,
+  "tau_slow_s": 172800.0,
+  "note": "B2 on April 2017 per pool: [intercept, coef on diff/400, coef on white]. Taus from draft/form_kernel2.md.",
+  "written_at_git": "4f76b60+uncommitted",
+  "h1_null_margin": 1.6797910761819018e-05,
+  "h1_null_margin_source": "false_positive_sim_runs_f100_finished.csv: largest spurious H1 gain over 500 no-form replications (worlds: rating fixed, rating reacts, strength drifts)"
+}

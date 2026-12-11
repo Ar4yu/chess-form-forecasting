@@ -1,0 +1,12 @@
+data/
+*.parquet
+*.pgn
+*.pgn.zst
+*.zst
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+results/*.log
+exploratory/results/*.log
