@@ -83,7 +83,6 @@ python -m exploratory.ceiling_lgbm
 
 Code: [CODE_LINK]
 
-Paper: [PAPER_LINK]
 
 Video: [VIDEO_LINK]
 
