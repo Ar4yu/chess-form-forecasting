@@ -1,6 +1,6 @@
 """The pre-registered final test (PREREG.md). Run ONCE on January-February 2018, after Aaryaman approves PREREG.md.
 
-Revised 9 Nov 2026 (evening), before approval and before any 2018 data, after Prof. Preciado's feedback and the no-form
+Revised 9 Nov 2026 (evening), before approval and before any 2018 data, after instructor feedback and the no-form
 simulation (PREREG.md section 7): H1 is tested against the no-form margin from the simulation, not against zero;
 intervals are two-way (player x opponent); the win/draw/loss forecast is a secondary test.
 

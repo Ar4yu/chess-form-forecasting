@@ -1,6 +1,6 @@
 # Chess form forecasting
 
-This repository contains the code for the ESE 4380/5380 time-series project by Aaryaman Jaising. It asks whether a player's recent performance adds predictive value beyond the rating system in Lichess games. The main model is a two-state finished-games-only filter with fast and slow residual states. The preregistered 2018 held-out comparison is the confirmatory result; opponent form, openings, style, engine accuracy, and LightGBM are exploratory. A predictive gain is not evidence of a psychological mechanism.
+This repository contains the code for the ESE 4380/5380 time-series project by Aaryaman Jaising. It asks whether a player's recent performance adds predictive value beyond the rating system in Lichess games. The main model is a two-state finished-games-only filter with fast and slow residual states. The preregistered 2018 held-out comparison is the confirmatory result; opponent form, openings, style, engine accuracy, and LightGBM are exploratory. The claim is a forecasting one.
 
 ## Data
 
@@ -82,6 +82,8 @@ python -m exploratory.ceiling_lgbm
 ## Links
 
 Code: [CODE_LINK]
+
+Paper: [PAPER_LINK]
 
 Video: [VIDEO_LINK]
 

@@ -1,5 +1,5 @@
 """Two-way (player x opponent) intervals for the primary fast-state comparison and for the end-time table.
-EXPLORATORY, June-December 2017 (rolling origins). Prof. Preciado's 25 Nov feedback, item 2; plan item E2.
+EXPLORATORY, June-December 2017 (rolling origins). Instructor feedback, 25 Nov 2026, item 2; plan item E2.
 
 Why this script exists. The end-time table (results/endtime_sensitivity.md) and the headline "fast state on top of
 slow" number (-2.01e-4) used a PLAYER bootstrap: resample cohort players, each player's rows move together. That
@@ -270,7 +270,7 @@ def report():
                            "fast on top of slow, this rule minus primary (two-way)": fmt(ptd, diffT, 1)})
 
     L = ["# Two-way intervals for the primary fast-state comparison and the end-time table (EXPLORATORY: June–December 2017)", "",
-         "Prof. Preciado, 25 Nov: *\"Complete the two-way uncertainty for the primary fast-state comparison and explain how "
+         "Instructor feedback, 25 Nov 2026: complete the two-way uncertainty for the primary fast-state comparison and explain how "
          "repeated player/opponent roles and games with two sampled players are handled.\"* This file does both.", "",
          "**The quantity.** The *fast state on top of the slow state*: mean over test rows of log-loss(two-state filter) − "
          "log-loss(slow-only filter), expected-score log-loss with a draw coded ½, τ frozen at 30 min and 2 days, fitted on "

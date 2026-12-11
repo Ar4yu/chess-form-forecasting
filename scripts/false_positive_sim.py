@@ -1,4 +1,4 @@
-"""No-form simulation with a false-positive diagnostic (Preciado's feedback, checkpoint v3).
+"""No-form simulation with a false-positive diagnostic (instructor feedback, checkpoint v3).
 
 Question: if there is NO short-term state at all, how often does our form-detection pipeline say there is one,
 and what time scale tau does it pick?

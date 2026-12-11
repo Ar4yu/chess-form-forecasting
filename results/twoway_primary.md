@@ -1,6 +1,6 @@
 # Two-way intervals for the primary fast-state comparison and the end-time table (EXPLORATORY: June–December 2017)
 
-Prof. Preciado, 25 Nov: *"Complete the two-way uncertainty for the primary fast-state comparison and explain how repeated player/opponent roles and games with two sampled players are handled."* This file does both.
+Instructor feedback (25 Nov 2026): complete the two-way uncertainty for the primary fast-state comparison and explain how repeated player/opponent roles and games with two sampled players are handled. This file does both.
 
 **The quantity.** The *fast state on top of the slow state*: mean over test rows of log-loss(two-state filter) − log-loss(slow-only filter), expected-score log-loss with a draw coded ½, τ frozen at 30 min and 2 days, fitted on the rolling origins (each test month scored by fits on earlier months). It is the 2017 version of H1. Negative = the fast state helps. Units: ×10⁻⁴ nats per player-game. Per-row losses are rebuilt with exactly the code path of `scripts.endtime_sensitivity` (point estimates agree with `results/endtime_sensitivity.md` to the digits shown) and cached in `data/endtime_rowlosses.parquet`.
 

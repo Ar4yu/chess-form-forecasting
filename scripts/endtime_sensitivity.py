@@ -1,4 +1,4 @@
-"""Conservative end-time sensitivity for the finished-games-only state (Prof. Preciado's 12 Nov feedback, priority 1).
+"""Conservative end-time sensitivity for the finished-games-only state (instructor feedback, 12 Nov 2026, priority 1).
 EXPLORATORY, June-December 2017.
 
 A game's end time is an ESTIMATE (start + clock time both sides used). The primary state lets a game's surprise enter
