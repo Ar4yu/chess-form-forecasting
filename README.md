@@ -81,9 +81,6 @@ python -m exploratory.ceiling_lgbm
 
 ## Links
 
-Code: [CODE_LINK]
-
-
 Paper: [docs/paper.pdf](docs/paper.pdf) · Slides: [docs/slides.pdf](docs/slides.pdf)
 
 ## License and author
